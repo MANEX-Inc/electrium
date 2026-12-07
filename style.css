@@ -1,11 +1,3 @@
-@font-face {
-    font-family: "MANEX Sans";
-    src: url("fonts/MANEX-Sans-Semibold.woff2") format("woff2");
-    font-style: normal;
-    font-weight: 600;
-    font-display: swap;
-}
-
 :root {
     color-scheme: light;
     --ink: #171d49;
@@ -36,7 +28,7 @@ body {
 }
 
 h1, h2, h3, h4, .logo, .timeline-date, footer h2 {
-    font-family: "MANEX Sans", "Segoe UI", sans-serif;
+    font-family: "Segoe UI Variable Display", "Segoe UI", sans-serif;
     font-weight: 600;
 }
 a { color: inherit; }
@@ -143,7 +135,7 @@ nav {
 .hero p {
     margin-top: 22px;
     color: #d4d9f4;
-    font-family: "MANEX Sans", "Segoe UI", sans-serif;
+    font-family: "Segoe UI Variable Display", "Segoe UI", sans-serif;
     font-size: clamp(1.25rem, 2.3vw, 1.6rem);
     line-height: 1.4;
 }
@@ -232,7 +224,7 @@ nav {
     transform: rotate(-8deg);
 }
 .energy-core span {
-    font-family: "MANEX Sans", sans-serif;
+    font-family: "Segoe UI Variable Display", sans-serif;
     font-size: 4rem;
     font-weight: 600;
     line-height: 1;
@@ -267,7 +259,7 @@ nav {
     right: 0;
     bottom: 3%;
     color: rgba(224, 228, 255, .52);
-    font-family: "MANEX Sans", sans-serif;
+    font-family: "Segoe UI Variable Display", sans-serif;
     font-size: .8rem;
     font-weight: 600;
     letter-spacing: .14em;
@@ -354,7 +346,7 @@ nav {
     display: block;
     margin-bottom: 23px;
     color: #6573b4;
-    font-family: "MANEX Sans", sans-serif;
+    font-family: "Segoe UI Variable Display", sans-serif;
     font-size: .82rem;
     letter-spacing: .04em;
 }
@@ -559,7 +551,7 @@ footer p { margin-top: 5px; color: var(--muted); font-size: .9rem; }
     position: relative;
     z-index: 1;
     color: rgba(247, 248, 255, .92);
-    font-family: "MANEX Sans", "Segoe UI", sans-serif;
+    font-family: "Segoe UI Variable Display", "Segoe UI", sans-serif;
     font-size: 7.2rem;
     line-height: 1;
     transform: rotate(7deg);
@@ -693,7 +685,7 @@ footer h2 { letter-spacing: .13em; }
     right: 23%;
     bottom: -120px;
     color: rgba(103, 107, 198, .07);
-    font-family: "MANEX Sans", sans-serif;
+    font-family: "Segoe UI Variable Display", sans-serif;
     font-size: 22rem;
     line-height: 1;
     pointer-events: none;
@@ -728,7 +720,7 @@ footer h2 { letter-spacing: .13em; }
     border-radius: 12px;
     color: #5269c1;
     background: #edf0ff;
-    font-family: "MANEX Sans", sans-serif;
+    font-family: "Segoe UI Variable Display", sans-serif;
     font-size: 1.2rem;
 }
 .page-org .card:nth-child(1) h3::before { content: "A"; }
@@ -753,7 +745,7 @@ footer h2 { letter-spacing: .13em; }
     top: 20px;
     left: 24px;
     color: #6f79af;
-    font-family: "MANEX Sans", sans-serif;
+    font-family: "Segoe UI Variable Display", sans-serif;
     font-size: .67rem;
     letter-spacing: .1em;
 }
@@ -981,7 +973,7 @@ body {
     display: block;
     margin: 8px 0 18px;
     color: #c5bbff;
-    font-family: "MANEX Sans", "Segoe UI", sans-serif;
+    font-family: "Segoe UI Variable Display", "Segoe UI", sans-serif;
     font-size: .74rem;
     font-weight: 600;
     letter-spacing: .13em;
@@ -990,7 +982,7 @@ body {
 .page-team .staff-card .member-name {
     margin: 0;
     color: #f3f4ff;
-    font-family: "MANEX Sans", "Segoe UI", sans-serif;
+    font-family: "Segoe UI Variable Display", "Segoe UI", sans-serif;
     font-size: 1.35rem;
     font-weight: 600;
 }
@@ -1358,4 +1350,125 @@ footer p { margin-top: 0; font-size: .78rem; }
 }
 @media (prefers-reduced-motion: reduce) {
     .hero-artwork { animation: none !important; }
+}
+
+
+/* Native typography and lighter, rounded glass surfaces */
+:root {
+    --radius-card: 24px;
+    --radius-panel: 34px;
+    --radius-control: 999px;
+}
+body {
+    font-family: "Segoe UI Variable Display", "Segoe UI Variable", "Segoe UI", Arial, sans-serif;
+    background-attachment: scroll;
+}
+h1, h2, h3, h4, .logo, .timeline-date, footer h2,
+.hero p, .hero-year, .card-index, .staff-role {
+    font-family: "Segoe UI Variable Display", "Segoe UI Variable", "Segoe UI", Arial, sans-serif;
+}
+.hero {
+    width: min(1360px, calc(100% - 48px));
+    min-height: min(740px, calc(100svh - 100px));
+    margin: 24px auto 0;
+    border: 1px solid rgba(208, 210, 255, .19);
+    border-radius: var(--radius-panel);
+    background:
+        radial-gradient(ellipse at 78% 12%, rgba(153, 111, 255, .23), transparent 39rem),
+        radial-gradient(ellipse at 12% 94%, rgba(78, 130, 255, .18), transparent 34rem),
+        linear-gradient(145deg, rgba(29, 39, 86, .78), rgba(22, 20, 61, .73));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.1), 0 32px 80px rgba(3,5,23,.3);
+    backdrop-filter: blur(14px) saturate(125%);
+}
+.hero::before {
+    opacity: .42;
+    background:
+        radial-gradient(circle at 75% 50%, rgba(169, 138, 255, .17), transparent 29rem),
+        linear-gradient(135deg, rgba(255,255,255,.035), transparent 44%);
+    background-size: auto;
+    mask-image: none;
+}
+.hero::after {
+    top: 13%;
+    bottom: 13%;
+    background: linear-gradient(transparent, rgba(200, 204, 255, .11), transparent);
+}
+.hero-visual::before {
+    border-color: rgba(207, 197, 255, .19);
+    background: radial-gradient(circle, rgba(128, 100, 222, .2), rgba(75, 90, 185, .08) 54%, transparent 74%);
+    box-shadow: 0 0 68px rgba(102, 86, 205, .17), inset 0 0 0 20px rgba(195, 197, 255, .025);
+}
+.hero-visual::after { border-color: rgba(181, 192, 255, .11); }
+.hero-visual .hero-artwork {
+    height: min(460px, 52vw);
+    filter: drop-shadow(0 18px 32px rgba(3, 6, 25, .32));
+}
+.nav-container {
+    border-radius: var(--radius-control);
+}
+.nav-links a, .button { border-radius: var(--radius-control); }
+.button { padding-right: 23px; padding-left: 23px; }
+.home-section .cards { gap: 18px; }
+.home-section .card {
+    padding: 28px;
+    border: 1px solid rgba(197, 203, 255, .15);
+    border-radius: var(--radius-card);
+    background: linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.025));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.065), 0 14px 32px rgba(1,4,20,.13);
+    backdrop-filter: none;
+}
+.home-section .card:nth-child(2), .home-section .card:nth-child(3) {
+    background: linear-gradient(145deg, rgba(137, 115, 221, .1), rgba(255,255,255,.025));
+}
+.home-section .card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(194, 177, 255, .36);
+    background: linear-gradient(145deg, rgba(255,255,255,.095), rgba(126, 112, 217, .065));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.09), 0 18px 36px rgba(1,4,20,.2);
+}
+.page-intro {
+    min-height: 238px;
+    border: 1px solid rgba(196, 202, 255, .16);
+    border-radius: var(--radius-panel);
+    background:
+        radial-gradient(ellipse at 88% 0%, rgba(152, 117, 255, .16), transparent 29rem),
+        linear-gradient(140deg, rgba(35, 46, 98, .68), rgba(31, 26, 71, .52));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 20px 48px rgba(0,3,20,.17);
+    border-image: none;
+}
+.page-intro::before { opacity: .32; }
+.card, .member-card, .timeline-card,
+.page-team .member-card, .page-org .card, .page-research .card,
+.page-about .card, .page-timeline .timeline-card {
+    border-radius: var(--radius-card);
+    background: linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.025));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 14px 34px rgba(0,3,20,.15);
+    backdrop-filter: none;
+}
+.page-team .member-card:hover, .page-org .card:hover, .page-research .card:hover,
+.page-about .card:hover, .page-timeline .timeline-card:hover {
+    transform: translateY(-2px);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.09), 0 18px 36px rgba(0,3,20,.2);
+}
+.home-cta {
+    border-radius: var(--radius-panel);
+    backdrop-filter: blur(10px) saturate(120%);
+}
+.home-cta::before { opacity: .7; }
+footer {
+    background: rgba(9, 13, 34, .56);
+    backdrop-filter: blur(10px);
+}
+@media (max-width: 850px) {
+    .hero {
+        width: min(calc(100% - 32px), 760px);
+        min-height: auto;
+        border-radius: 28px;
+    }
+}
+@media (max-width: 560px) {
+    .hero { width: calc(100% - 20px); border-radius: 24px; }
+    .page-intro { border-radius: 24px; }
+    .home-section .card:nth-child(n) { padding: 24px; }
+    .home-cta { border-radius: 26px; }
 }
