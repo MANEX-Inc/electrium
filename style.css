@@ -707,3 +707,57 @@ footer h2 { letter-spacing: .13em; }
     .home-cta { align-items: flex-start; flex-direction: column; gap: 8px; }
     .home-cta .button { margin-top: 12px; }
 }
+
+.page-about .card h3 { margin-bottom: 12px; font-size: 1.34rem; }
+.page-about .card:nth-child(2) { background: linear-gradient(145deg, #fff, #f2f4ff); }
+.page-about .card:nth-child(3) { background: linear-gradient(145deg, #fff, #f3f0ff); }
+.page-about .card:nth-child(4) { background: linear-gradient(145deg, #fff, #eef2ff); }
+
+.page-org .card { position: relative; border-left: 3px solid #637fe1; }
+.page-org .card:nth-child(2) { border-left-color: #7861dc; }
+.page-org .card:nth-child(3) { border-left-color: #8b73d8; }
+.page-org .card:nth-child(4) { border-left-color: #5189c6; }
+.page-org .card h3 { min-height: 48px; margin-bottom: 12px; display: flex; align-items: center; gap: 12px; }
+.page-org .card h3::before {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #d8def9;
+    border-radius: 12px;
+    color: #5269c1;
+    background: #edf0ff;
+    font-family: "MANEX Sans", sans-serif;
+    font-size: 1.2rem;
+}
+.page-org .card:nth-child(1) h3::before { content: "A"; }
+.page-org .card:nth-child(2) h3::before { content: "E"; color: #6952c7; background: #f1edff; border-color: #ded6fb; }
+.page-org .card:nth-child(3) h3::before { content: "M"; color: #5068ae; background: #edf2fb; border-color: #d9e2f3; }
+.page-org .card:nth-child(4) h3::before { content: "N"; color: #4c82b8; background: #edf5fb; border-color: #d8e7f5; }
+
+.page-research .cards { counter-reset: research-card; }
+.page-research .card {
+    position: relative;
+    min-height: 200px;
+    padding-top: 59px;
+    border-top: 3px solid #5978df;
+}
+.page-research .card:nth-child(2) { border-top-color: #7861dc; }
+.page-research .card:nth-child(3) { border-top-color: #4f91c8; }
+.page-research .card:nth-child(4) { border-top-color: #9271db; }
+.page-research .card::before {
+    counter-increment: research-card;
+    content: "FIELD NOTE  /  0" counter(research-card);
+    position: absolute;
+    top: 20px;
+    left: 24px;
+    color: #6f79af;
+    font-family: "MANEX Sans", sans-serif;
+    font-size: .67rem;
+    letter-spacing: .1em;
+}
+
+@media (max-width: 560px) {
+    .page-research .card { min-height: auto; padding-top: 52px; }
+}
