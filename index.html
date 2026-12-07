@@ -6,7 +6,9 @@
 <meta name="theme-color" content="#171d49">
 <meta name="description" content="Electrium was formed by the merger of Allium and Electrovation on 1 August 2026.">
 <title>Electrium — Allium + Electrovation</title>
-<link rel="stylesheet" href="style.css">
+<link rel="preload" href="style.css" as="style" fetchpriority="high">
+<link rel="preload" href="fonts/MANEX-Sans-Semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css" fetchpriority="high">
 </head>
 <body>
 
@@ -42,11 +44,7 @@
         </div>
 
         <div class="hero-visual" aria-hidden="true">
-            <div class="orbit"></div>
-            <div class="energy-core"><span>E</span></div>
-            <div class="signal signal-one"><span class="signal-dot"></span>THREE PHASES</div>
-            <div class="signal signal-two">ALLIUM <span class="signal-arrow">+</span> ELECTROVATION</div>
-            <div class="hero-year">2019 <span>—</span> 2026</div>
+            <img class="hero-artwork" src="electrium.png" alt="" width="560" height="440" fetchpriority="high" decoding="async">
         </div>
     </section>
 
