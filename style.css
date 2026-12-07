@@ -774,7 +774,7 @@ body {
         radial-gradient(ellipse at 88% 9%, rgba(115, 68, 183, .34), transparent 33rem),
         radial-gradient(ellipse at 76% 78%, rgba(45, 62, 139, .28), transparent 36rem),
         linear-gradient(135deg, #090e28 0%, #111735 52%, #17112f 100%);
-    background-attachment: fixed;
+    background-attachment: scroll;
 }
 nav {
     border-bottom-color: rgba(202, 208, 255, .13);
@@ -1027,7 +1027,7 @@ body {
         radial-gradient(ellipse at 78% 11%, rgba(91, 63, 163, .22), transparent 42rem),
         radial-gradient(ellipse at 8% 45%, rgba(39, 71, 154, .17), transparent 46rem),
         linear-gradient(180deg, #0b1029 0%, #0a0e23 44%, #0c1026 100%);
-    background-attachment: fixed;
+    background-attachment: scroll;
 }
 nav {
     border-bottom: 1px solid rgba(190, 199, 255, .12);
