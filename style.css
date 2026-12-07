@@ -667,3 +667,43 @@ footer h2 { letter-spacing: .13em; }
     .page-org .card { min-height: auto; }
     .page-about > div[style*="text-align:center"] { padding: 24px 18px; }
 }
+
+.nav-links a[aria-current="page"] {
+    color: var(--ink);
+    background: #f0f1fa;
+    box-shadow: inset 0 -2px 0 #7861dc;
+}
+.home-cta-wrap { padding-top: 8px; }
+.home-cta {
+    position: relative;
+    min-height: 215px;
+    padding: 36px clamp(25px, 5vw, 56px);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    border: 1px solid #d9def2;
+    border-radius: 18px;
+    background: linear-gradient(115deg, #e9edff, #f0ebff 70%, #e6e8fa);
+}
+.home-cta::after {
+    content: "E";
+    position: absolute;
+    right: 23%;
+    bottom: -120px;
+    color: rgba(103, 107, 198, .07);
+    font-family: "MANEX Sans", sans-serif;
+    font-size: 22rem;
+    line-height: 1;
+    pointer-events: none;
+}
+.home-cta-copy { position: relative; z-index: 1; max-width: 620px; }
+.home-cta .eyebrow { margin-bottom: 8px; color: #626bb0; }
+.home-cta h2 { margin-bottom: 7px; color: var(--ink); font-size: clamp(1.6rem, 3vw, 2.1rem); }
+.home-cta p { color: var(--muted); }
+.home-cta .button { position: relative; z-index: 1; flex: 0 0 auto; margin-top: 0; }
+@media (max-width: 650px) {
+    .home-cta { align-items: flex-start; flex-direction: column; gap: 8px; }
+    .home-cta .button { margin-top: 12px; }
+}
